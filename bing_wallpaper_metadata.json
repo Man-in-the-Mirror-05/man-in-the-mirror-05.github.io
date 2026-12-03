@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20251221",
-    "urlBase": "/th?id=OHR.WintersolsticeY25_ZH-CN6462419684",
-    "filename": "WintersolsticeY25",
-    "headline": "美丽的雾凇景色",
-    "copyright": "美丽的雾凇景色，大庆市，黑龙江省，中国 (© Dashu Xinganling/shutterstock)",
-    "download_time": "2025-12-21T20:47:28.909413"
-  },
-  {
     "enddate": "20251223",
     "urlBase": "/th?id=OHR.ReindeerFinland_ZH-CN6822163943",
     "filename": "ReindeerFinland",
@@ -238,5 +230,13 @@
     "headline": "掠过海面",
     "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
     "download_time": "2026-11-29T00:00:06.290633"
+  },
+  {
+    "enddate": "20261203",
+    "urlBase": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144",
+    "filename": "FicasBenghalensis",
+    "headline": "扎根历史",
+    "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+    "download_time": "2026-12-04T00:00:07.018402"
   }
 ]
