@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20251223",
-    "urlBase": "/th?id=OHR.ReindeerFinland_ZH-CN6822163943",
-    "filename": "ReindeerFinland",
-    "headline": "当节日的魔法踩着蹄声而来",
-    "copyright": "冬雪中的驯鹿，拉普兰德，芬兰 (© Roberto Moiola/Getty Images)",
-    "download_time": "2025-12-23T20:33:33.957043"
-  },
-  {
     "enddate": "20251225",
     "urlBase": "/th?id=OHR.SantaGlobe_ZH-CN7032279153",
     "filename": "SantaGlobe",
@@ -238,5 +230,13 @@
     "headline": "扎根历史",
     "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
     "download_time": "2026-12-04T00:00:07.018402"
+  },
+  {
+    "enddate": "20261205",
+    "urlBase": "/th?id=OHR.SanibelMangroves_ZH-CN3894715519",
+    "filename": "SanibelMangroves",
+    "headline": "水岸边的生命",
+    "copyright": "鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)",
+    "download_time": "2026-12-05T00:00:06.302890"
   }
 ]
