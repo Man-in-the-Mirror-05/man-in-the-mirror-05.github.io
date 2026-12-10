@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20260502",
-    "urlBase": "/th?id=OHR.GreenJasper_ZH-CN3030401138",
-    "filename": "GreenJasper",
-    "headline": "贾斯珀的自然魅力",
-    "copyright": "阿尔伯塔省贾斯珀国家公园中的小型湖泊与湿地，加拿大 (© Don White/Getty Images)",
-    "download_time": "2026-05-02T13:18:39.667314"
-  },
-  {
     "enddate": "20260701",
     "urlBase": "/th?id=OHR.DungeonPark_ZH-CN9544093701",
     "filename": "DungeonPark",
@@ -238,5 +230,13 @@
     "headline": "荒野的呼吸",
     "copyright": "黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)",
     "download_time": "2026-12-10T00:00:07.146081"
+  },
+  {
+    "enddate": "20261211",
+    "urlBase": "/th?id=OHR.ChoptaTrek_ZH-CN8677683769",
+    "filename": "ChoptaTrek",
+    "headline": "礼赞大自然的巨人",
+    "copyright": "喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)",
+    "download_time": "2026-12-11T00:00:07.691345"
   }
 ]
