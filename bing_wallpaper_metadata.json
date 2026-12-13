@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20261106",
-    "urlBase": "/th?id=OHR.PipiwaiTrail_ZH-CN1811194311",
-    "filename": "PipiwaiTrail",
-    "headline": "穿越毛伊岛的绿色隧道",
-    "copyright": "竹林，皮皮维小径，哈莱亚卡拉国家公园，毛伊岛，夏威夷州，美国 (© MNStudio/Getty Images)",
-    "download_time": "2026-11-06T00:00:07.396142"
-  },
-  {
     "enddate": "20261109",
     "urlBase": "/th?id=OHR.TrianaSpain_ZH-CN6329291776",
     "filename": "TrianaSpain",
@@ -238,5 +230,13 @@
     "headline": "Hailing a holiday favorite",
     "copyright": "Poinsettia plant (© egiadone/Getty Images)",
     "download_time": "2026-12-13T00:00:13.221301"
+  },
+  {
+    "enddate": "20261214",
+    "urlBase": "/th?id=OHR.CarduelisFlammea_ZH-CN6704504459",
+    "filename": "CarduelisFlammea",
+    "headline": "观鸟爱好者，集合！",
+    "copyright": "暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)",
+    "download_time": "2026-12-14T00:00:06.008691"
   }
 ]
