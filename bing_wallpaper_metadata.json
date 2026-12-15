@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20261110",
-    "urlBase": "/th?id=OHR.RoseIsland_ZH-CN6477140814",
-    "filename": "RoseIsland",
-    "headline": "惬意放松，尽享海岛时光",
-    "copyright": "玫瑰岛航拍图，巴哈马 (© Abstract Aerial Art/Getty Images)",
-    "download_time": "2026-11-10T00:00:08.656107"
-  },
-  {
     "enddate": "20261111",
     "urlBase": "/th?id=OHR.Atlantica_ZH-CN6593995386",
     "filename": "Atlantica",
@@ -238,5 +230,13 @@
     "headline": "Birdwatchers assemble!",
     "copyright": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
     "download_time": "2026-12-15T00:00:08.565848"
+  },
+  {
+    "enddate": "20261216",
+    "urlBase": "/th?id=OHR.Pokljuka_ZH-CN4637610167",
+    "filename": "Pokljuka",
+    "headline": "白雪与山辉",
+    "copyright": "日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)",
+    "download_time": "2026-12-16T00:00:22.156762"
   }
 ]
