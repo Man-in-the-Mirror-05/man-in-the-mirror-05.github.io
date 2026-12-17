@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20261112",
-    "urlBase": "/th?id=OHR.NorthWindow_ZH-CN6734579353",
-    "filename": "NorthWindow",
-    "headline": "没有建筑师的建筑杰作",
-    "copyright": "北窗，拱门国家公园，莫阿布，犹他州，美国 (© lightphoto/Getty Images)",
-    "download_time": "2026-11-12T00:00:07.336499"
-  },
-  {
     "enddate": "20261113",
     "urlBase": "/th?id=OHR.AbrahamCanada_ZH-CN0344365912",
     "filename": "AbrahamCanada",
@@ -238,5 +230,13 @@
     "headline": "沿途皆是风景",
     "copyright": "第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)",
     "download_time": "2026-12-17T00:00:05.982288"
+  },
+  {
+    "enddate": "20261218",
+    "urlBase": "/th?id=OHR.PortoVenere_ZH-CN2256584154",
+    "filename": "PortoVenere",
+    "headline": "灵感闪耀的光芒",
+    "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
+    "download_time": "2026-12-18T00:00:05.668203"
   }
 ]
