@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20261113",
-    "urlBase": "/th?id=OHR.AbrahamCanada_ZH-CN0344365912",
-    "filename": "AbrahamCanada",
-    "headline": "冰下秘境",
-    "copyright": "亚伯拉罕湖，艾伯塔省，加拿大 (© Guang Cao/Getty Images)",
-    "download_time": "2026-11-13T00:00:06.677522"
-  },
-  {
     "enddate": "20261114",
     "urlBase": "/th?id=OHR.BlueHK_ZH-CN1382345392",
     "filename": "BlueHK",
@@ -238,5 +230,13 @@
     "headline": "灵感闪耀的光芒",
     "copyright": "韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)",
     "download_time": "2026-12-18T00:00:05.668203"
+  },
+  {
+    "enddate": "20261219",
+    "urlBase": "/th?id=OHR.Ailuropoda_ZH-CN5419382955",
+    "filename": "Ailuropoda",
+    "headline": "黑白相映的冬天",
+    "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+    "download_time": "2026-12-19T00:00:07.317629"
   }
 ]
