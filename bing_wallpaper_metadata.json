@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20261114",
-    "urlBase": "/th?id=OHR.BlueHK_ZH-CN1382345392",
-    "filename": "BlueHK",
-    "headline": "唯有向上发展",
-    "copyright": "中国香港维多利亚港 (© Juan Romero/Cavan Images)",
-    "download_time": "2026-11-14T00:00:05.786236"
-  },
-  {
     "enddate": "20261115",
     "urlBase": "/th?id=OHR.FirstFrost_ZH-CN2219029557",
     "filename": "FirstFrost",
@@ -238,5 +230,13 @@
     "headline": "黑白相映的冬天",
     "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
     "download_time": "2026-12-19T00:00:07.317629"
+  },
+  {
+    "enddate": "20261220",
+    "urlBase": "/th?id=OHR.Hamnoy_ZH-CN5658619076",
+    "filename": "Hamnoy",
+    "headline": "温暖极夜",
+    "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
+    "download_time": "2026-12-20T00:00:06.391955"
   }
 ]
