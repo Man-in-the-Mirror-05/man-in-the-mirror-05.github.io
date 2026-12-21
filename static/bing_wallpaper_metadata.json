@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20261116",
-    "urlBase": "/th?id=OHR.GilaCliff_ZH-CN2393001519",
-    "filename": "GilaCliff",
-    "headline": "历经岁月，屹立不倒",
-    "copyright": "美国新墨西哥州吉拉悬崖民居国家纪念地 (© Chiara Salvadori/Getty Images)",
-    "download_time": "2026-11-16T00:00:07.103187"
-  },
-  {
     "enddate": "20261117",
     "urlBase": "/th?id=OHR.TrailCedars_ZH-CN2670680285",
     "filename": "TrailCedars",
@@ -238,5 +230,13 @@
     "headline": "班夫的美景",
     "copyright": "梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)",
     "download_time": "2026-12-21T00:00:06.633992"
+  },
+  {
+    "enddate": "20261222",
+    "urlBase": "/th?id=OHR.KunmingSolstice_ZH-CN2654615633",
+    "filename": "KunmingSolstice",
+    "headline": "最长之夜的金色光芒",
+    "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+    "download_time": "2026-12-22T00:00:07.065806"
   }
 ]
