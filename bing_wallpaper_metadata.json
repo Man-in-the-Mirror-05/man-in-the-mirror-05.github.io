@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20261117",
-    "urlBase": "/th?id=OHR.TrailCedars_ZH-CN2670680285",
-    "filename": "TrailCedars",
-    "headline": "走进广阔的大自然",
-    "copyright": "雪松林步道，冰川国家公园，蒙大拿州，美国 (© DBushue Photography/Getty Images)",
-    "download_time": "2026-11-17T00:00:06.348198"
-  },
-  {
     "enddate": "20261118",
     "urlBase": "/th?id=OHR.BarnOwlsUnite_ZH-CN2930153291",
     "filename": "BarnOwlsUnite",
@@ -238,5 +230,13 @@
     "headline": "最长之夜的金色光芒",
     "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
     "download_time": "2026-12-22T00:00:07.065806"
+  },
+  {
+    "enddate": "20261223",
+    "urlBase": "/th?id=OHR.EdinburghHoliday_ZH-CN6209444620",
+    "filename": "EdinburghHoliday",
+    "headline": "披上璀璨灯饰",
+    "copyright": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
+    "download_time": "2026-12-23T00:00:07.401876"
   }
 ]
