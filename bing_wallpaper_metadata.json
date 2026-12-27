@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20261123",
-    "urlBase": "/th?id=OHR.FibonacciFern_ZH-CN3882237848",
-    "filename": "FibonacciFern",
-    "headline": "自然中的几何之美",
-    "copyright": "蕨类植物的卷曲嫩叶 (© Reza Saputra/Getty Images)",
-    "download_time": "2026-11-23T00:00:06.106474"
-  },
-  {
     "enddate": "20261124",
     "urlBase": "/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869",
     "filename": "CairngormsSquirrel",
@@ -238,5 +230,13 @@
     "headline": "冰山诞生的地方",
     "copyright": "北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)",
     "download_time": "2026-12-27T00:00:05.696306"
+  },
+  {
+    "enddate": "20261228",
+    "urlBase": "/th?id=OHR.GwaliorTemple_ZH-CN4486212672",
+    "filename": "GwaliorTemple",
+    "headline": "砂岩上的雕刻",
+    "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
+    "download_time": "2026-12-28T00:00:06.900009"
   }
 ]
