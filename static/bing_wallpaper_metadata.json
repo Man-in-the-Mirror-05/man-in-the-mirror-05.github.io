@@ -1,13 +1,5 @@
 [
   {
-    "enddate": "20261125",
-    "urlBase": "/th?id=OHR.SunsetPoint_ZH-CN5737034685",
-    "filename": "SunsetPoint",
-    "headline": "美国西南部的一场雪",
-    "copyright": "日落观景点，布莱斯峡谷国家公园，犹他州 (© Colin D. Young/Alamy)",
-    "download_time": "2026-11-25T00:00:07.216201"
-  },
-  {
     "enddate": "20261126",
     "urlBase": "/th?id=OHR.RFHilo_ZH-CN5962114314",
     "filename": "RFHilo",
@@ -238,5 +230,13 @@
     "headline": "初尝巧克力山",
     "copyright": "巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)",
     "download_time": "2026-12-29T00:00:07.138457"
+  },
+  {
+    "enddate": "20261230",
+    "urlBase": "/th?id=OHR.CastleCalascio_ZH-CN6979266451",
+    "filename": "CastleCalascio",
+    "headline": "云端堡垒",
+    "copyright": "卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)",
+    "download_time": "2026-12-30T00:00:06.937412"
   }
 ]
